@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        nodejs "node-js18" // Replace with the NodeJS tool you configured in Jenkins
+        nodejs "node-js24" // Replace with the NodeJS tool you configured in Jenkins
     }
 
     stages {
